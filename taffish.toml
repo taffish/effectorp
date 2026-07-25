@@ -1,0 +1,51 @@
+[package]
+name = "effectorp"
+kind = "tool"
+version = "3.0"
+release = 1
+license = "Apache-2.0"
+main = "src/main.taf"
+
+[repository]
+url = "https://github.com/taffish/effectorp"
+
+[command]
+name = "taf-effectorp"
+
+[runtime]
+pipe = true
+command_mode = true
+
+[container]
+image = "ghcr.io/taffish/effectorp:3.0-r1"
+dockerfile = "docker/Dockerfile"
+build_platforms = "linux/amd64,linux/arm64"
+
+[meta]
+domain = "bio"
+categories = ["plant-pathology", "effector-prediction", "protein", "machine-learning", "secretome"]
+keywords = ["EffectorP", "fungal effector", "oomycete effector", "apoplastic effector", "cytoplasmic effector", "secreted protein", "WEKA", "plant pathogen"]
+description = "Commit-pinned EffectorP 3.0 runtime for classifying secreted fungal and oomycete proteins as apoplastic, cytoplasmic, dual-localized, or non-effectors."
+
+[upstream]
+name = "EffectorP 3.0"
+type = "github"
+repo = "JanaSperschneider/EffectorP-3.0"
+homepage = "https://effectorp.csiro.au/"
+manual = "https://github.com/JanaSperschneider/EffectorP-3.0/blob/157a99d54c9ee02101c6b7a4ed5fb55d69193f18/README.md"
+release_url = "https://github.com/JanaSperschneider/EffectorP-3.0/commit/157a99d54c9ee02101c6b7a4ed5fb55d69193f18"
+downloads = "https://github.com/JanaSperschneider/EffectorP-3.0/archive/157a99d54c9ee02101c6b7a4ed5fb55d69193f18.tar.gz"
+version = "157a99d54c9ee02101c6b7a4ed5fb55d69193f18"
+commit = "157a99d54c9ee02101c6b7a4ed5fb55d69193f18"
+license = "GPL-3.0-or-later with CSIRO Section 7 terms; bundled WEKA 3.8.4 is GPL-3.0"
+description = "Machine-learning classifier for apoplastic and cytoplasmic effectors in fungal and oomycete secretomes."
+citation = "Sperschneider J, Dodds PN. EffectorP 3.0: Prediction of Apoplastic and Cytoplasmic Effectors in Fungi and Oomycetes. Mol Plant Microbe Interact. 2022;35(2):146-156."
+doi = "10.1094/MPMI-08-21-0201-R"
+pmid = "34698534"
+watch = "manual"
+
+[smoke]
+backend = "docker"
+timeout = 900
+exist = ["effectorp", "EffectorP.py", "python3", "java", "sh", "grep", "find", "wc", "sha256sum", "ldd"]
+test = ["/opt/effectorp/share/testdata/effectorp-smoke.sh identity", "/opt/effectorp/share/testdata/effectorp-smoke.sh standard", "/opt/effectorp/share/testdata/effectorp-smoke.sh fungal"]
