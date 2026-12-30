@@ -8,6 +8,10 @@ EffectorP classifies protein sequence records and reports prediction scores.
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+EffectorP 3.0 at commit `157a99d54c9e` provides `effectorp` and its alias `EffectorP.py`, with 90 models and a headless WEKA runtime. Secretion prediction is outside the scope of this package.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
