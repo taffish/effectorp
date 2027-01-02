@@ -8,7 +8,7 @@ EffectorP 3.0 is developed by the [EffectorP 3.0 project](https://effectorp.csir
 
 **TAFFISH Tool** · `effectorp` · `3.0-r1`
 
-📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/effectorp/3.0-r1/).\
+📖 **Usage guide** — See how to install and use this version on [TAFFISH Hub](https://taffish.github.io/en/apps/effectorp/3.0-r1/).\
 📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/effectorp) and [GHCR](https://github.com/taffish/effectorp/pkgs/container/effectorp).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
